@@ -1,17 +1,17 @@
 # TODO
 do this
 
-## Oversikt
-For å bestemme om det er et objekt innen kameraets syn, og om det beveger seg, er en prosess i flere steg. Aller først vil vi finne ut om det er et objekt i bildet. Dette gjøres ved bruk av filtre på bildedataen for å fjerne mye unødvendig informasjon - vi bryr oss ikke om teksturen, fargen etc. på objektet så lenge vi lett kan se at det er et distinkt objekt. Dette hindrer sjansen for at resten av programmet anser objektet som flere små deler, istedet for en helhet.
+## Overview
+To determine if there is an object within the camera's view and if it is moving, it is a multi-step process. First of all, we will find out if there is an object in the picture. This is done by using filters on the image data to remove much unnecessary information - we do not care about the texture, color, etc. on the object as long as we can easily see that it is a distinct object. This prevents the possibility that the rest of the program considers the object as several small parts, rather than a whole.
 
 ### TODO
-forklar hva som skjer etter at vi har funnet objekter
+Explain what happens after we find objects
 
-## Bildebehandling
+## Image processing
 ### TODO
-Forklar openCV, hvilke filtre som brukes og hvordan de virker.
-Trekk inn at de er egnet til å kjøres på FPGA?
+Explain openCV, what filters are used and how they work.
+Explain that they are suitable for running on FPGA?
 
-## Vurdering av objekter
+## Rating of objects
 ### TODO
-forklar hvordan vi bestemmer oss for hvilket objekt vi ser på (heuristikker), pros & cons ved hvert valg. Når vi har et objekt, hvordan bestemmer vi oss for at det beveger seg? (Areal, sammenlikne med forrige bilde)
+Explain how we decide what object we look at (heuristics), pros & cons of each choice. When we have an object, how do we decide that it is moving? (Area, Comparison with previous picture)
