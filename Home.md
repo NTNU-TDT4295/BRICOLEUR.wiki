@@ -2,8 +2,9 @@
 
 Table of contents
 
-- Software
+- Generelt
     - [Pipeline](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Pipeline)
+- Software
     - [Algoritme](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Algoritme)
 - Hardware
     - [PCB](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/PCB)
