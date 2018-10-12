@@ -1,0 +1,1 @@
+BRICOLEUR is a cute lil' computer that at some point this semester should be able to detect, within a reasonable certainty, if an object will collide with it.
