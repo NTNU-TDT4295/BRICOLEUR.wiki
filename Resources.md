@@ -1,3 +1,6 @@
+Paper describing the microarchitecture used for gaussian blur and dilation
+- https://ieeexplore.ieee.org/document/6881404
+
 Documentation for PYNQ
 - https://pynq.readthedocs.io/en/v2.3/getting_started.html
 
