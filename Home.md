@@ -6,7 +6,7 @@ Table of contents
     - [Pipeline](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Pipeline)
     - [Resources](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Resources)
 - Software
-    - [Algoritme](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Algoritme)
+    - [Algorithm](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Algorithm)
 - Hardware
     - [PCB](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/PCB)
     - [Fixed-point math](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Fixed-point)
