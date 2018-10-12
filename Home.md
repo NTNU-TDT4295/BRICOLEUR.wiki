@@ -2,7 +2,7 @@
 
 Table of contents
 
-- Generelt
+- General
     - [Pipeline](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Pipeline)
     - [Resources](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Ressurser)
 - Software
