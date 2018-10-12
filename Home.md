@@ -4,7 +4,7 @@ Table of contents
 
 - General
     - [Pipeline](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Pipeline)
-    - [Ressurser](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Ressurser)
+    - [Resources](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Resources)
 - Software
     - [Algoritme](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Algoritme)
 - Hardware
