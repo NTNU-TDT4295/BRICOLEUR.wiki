@@ -4,6 +4,7 @@ Table of contents
 
 - General
     - [Introduction](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Introduction)
+    - [Installation Guide](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Installation\ Guide)
     - [Pipeline](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Pipeline)
     - [Resources](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Resources)
 - Software
