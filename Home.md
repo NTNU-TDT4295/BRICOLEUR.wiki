@@ -12,3 +12,5 @@ Table of contents
 - Hardware
     - [PCB](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/PCB)
     - [Fixed-point math](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/Fixed-point)
+- Stuff
+    - [Quotes](https://github.com/NTNU-TDT4295/BRICOLEUR/wiki/quotes)
