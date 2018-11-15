@@ -2,6 +2,7 @@
 Eirik Vale Aase:
 
 * "Usosiale fuckers" - om sine foreldre
+* "Jeg er ikke uniformt fargelagt" - unnskyldning for at algoritmen er dårlig
 
 Jokke:
 
